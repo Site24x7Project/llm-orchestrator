@@ -1,0 +1,22 @@
+{
+  "name": "summary_translate_demo",
+  "steps": [
+    {
+      "id": "s1",
+      "type": "summarize",
+      "model": "local_mock",
+      "params": {}
+    },
+    {
+      "id": "s2",
+      "type": "translate",
+      "model": "local_mock",
+      "params": {
+        "to": "hi"
+      }
+    }
+  ],
+  "input": {
+    "text": "Artificial intelligence is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning (the acquisition of information and rules for using the information), reasoning (using rules to reach approximate or definite conclusions), and self-correction."
+  }
+}
